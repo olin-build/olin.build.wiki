@@ -1,6 +1,6 @@
 ## Python References
 
-* [Think Python, by Allen Downey](http://greenteapress.com/wp/think-python-2e/) – the class text
+* [Think Python, by Allen Downey](http://greenteapress.com/wp/think-python-2e/) – the SoftDes class text
 * [Python 3.5 Documentation](https://docs.python.org/3.5/)
 * [Python 3.5 Standard Library](https://docs.python.org/3.5/library/index.html)
 * [The Hitchhiker’s Guide to Python](http://docs.python-guide.org/), especially [Writing Great Python Code](http://docs.python-guide.org/en/latest/#writing-great-python-code)
