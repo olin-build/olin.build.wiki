@@ -1,6 +1,4 @@
-## UML Diagrams
-
-### Diagram Types
+## Diagram Types
 
 There are a number of types of UML diagrams. For this class, the most useful are:
 
@@ -13,7 +11,7 @@ Depending on your project, these may also be helpful:
 * A [State Diagram](https://en.wikipedia.org/wiki/UML_state_machine) depicts the different states that a system can be in. In this class, it is most useful to describe interactive programs, where a game might be displaying one of several screens. Sometimes it is useful to create state diagrams for individual objects within a program, rather than one diagram for the entire program state.
 * A [Use Case diagram](https://en.wikipedia.org/wiki/Use_case_diagram) represents the relationship between the user and the system. In a complex system that is defined UOCD-style, starting from use cases, this kind of diagram can be helpful in collecting use cases and starting to translate them into system structure and behavior.
 
-### Diagram Type Directories
+## Diagram Type Directories
 
 These online references variously include examples, text descriptions, and discussions of when to use each one.
 
@@ -24,24 +22,24 @@ These online references variously include examples, text descriptions, and discu
 
 *UML Distilled*, by Martin Fowler, is more involved reference that also has a lot of good material for how to think about programming in general. It's [available at the Olin Library](https://olin.tind.io/record/133644?ln=en).
 
-### Making Diagrams
+## Making Diagrams
 
-#### Drawing by Hand
+### Drawing by Hand
 
 Any of the Olin printer/scanners can mail a scan to you. For a diagram, taking a photo from a recent phone will probably work just as well.
 
-#### Slide Tools
+### Slide Tools
 
 For simple diagrams, you can get by with the draw tools in PowerPoint, Keynote, or Google Slides.
 
-#### Diagramming Software
+### Diagramming Software
 
 * On Windows, the standard commercial software diagram project is Visio.
  * On the Mac, it’s Omnigraffle, with Sketch nipping at the heels. (Sketch is less good at diagrams, but better at graphic design, so many people use it for everything. In this way it’s similar to Illustrator – but I practically never see software developers use Illustrator for diagrams.)
  * Gliffy and LucidChart are cloud-based collaborative diagram editors. Gliffy is free for students. (I don’t know whether the collaborative features are free.)
  * There’s a variety of free / open source draw programs, and also UML-specific drawing programs, mostly written in Java and portable among Linux/macOS/Windows; I’m not familiar with that world.
 
-#### Text-based diagram tools.
+### Text-based diagram tools
 
 [PlantUML](http://plantuml.com) produces an image from a text description. It can create a variety of different kinds of diagrams, shown on its home page.
 
@@ -51,7 +49,7 @@ There are Atom plugins for PlantUML and Mermaid, that display the image in one p
 
 [GraphViz](http://graphviz.org) is a general-purpose text-to-graph program. It’s not specific to, and doesn’t know about, class diagrams or UML, but can be used for this. It’s a useful tool to have in your toolbox.
 
-#### “Reverse-Engineering” Tools
+### “Reverse-Engineering” Tools
 
 These are tools that create UML diagrams from Python sources.
 
